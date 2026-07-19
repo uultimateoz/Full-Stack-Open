@@ -24,6 +24,7 @@ const NotePage = async ({ params }: { params: Promise<{ id: string }> }) => {
         </button>
       </form>
     </div>
+    )
 }
 
 export default NotePage
